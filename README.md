@@ -1,16 +1,23 @@
-## Hi there 👋
+# Александр Ларьков
 
-<!--
-**larkovsasha/larkovsasha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Бэкенд-разработчик (C++, Go)**
 
-Here are some ideas to get you started:
+Разрабатывал сервисы приёма и обработки сигналов на C++ с userver, gRPC и RabbitMQ.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проект
+
+**[Dynamo Simulator](https://github.com/larkovsasha/dynamo-sim)** - учебный симулятор распределённого key-value-хранилища на Go. Реализовал согласованное хеширование, репликацию и настраиваемые кворумы чтения и записи. В репозитории есть тесты и сценарии сетевых отказов и восстановления реплик.
+
+## Образование
+
+- **[НИУ ВШЭ в Нижнем Новгороде (HSE)](https://nnov.hse.ru/ba/cst)** - Компьютерные науки и технологии, 2024 - 2028.
+- **[Школа анализа данных Яндекса (YSDA)](https://shad.yandex.ru/)** - Инфраструктура больших данных, 2026 - 2028.
+
+## Навыки
+
+- C++23, Go, Python
+- Многопоточное программирование и синхронизация потоков
+- userver, HTTP, gRPC, RabbitMQ, PostgreSQL, S3, Docker, CI/CD
+- React, HTML, CSS
+
+**ICPC 2026** - четвертьфинал.
